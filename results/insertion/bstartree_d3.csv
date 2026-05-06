@@ -1,0 +1,2 @@
+tree,order,record_count,total_elapsed_ms,node_count,split_count,merge_count,height,node_utilization
+bstartree,3,100000,246.164708,38,24205,0,8,0.815789

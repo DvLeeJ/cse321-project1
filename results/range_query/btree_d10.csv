@@ -1,0 +1,2 @@
+tree,order,start_key,end_key,matching_rids,male_count,avg_gpa,avg_height,total_elapsed_ms
+btree,10,202000000,202100000,14317,7215,3.278474,174.057547,2.009333

@@ -1,0 +1,2 @@
+tree,order,delete_count,total_elapsed_ms,node_count,split_count,merge_count,height,node_utilization
+btree,10,2000,2.546875,7705,7709,9,5,0.669422

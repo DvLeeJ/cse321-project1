@@ -1,0 +1,2 @@
+tree,order,query_count,found_count,total_elapsed_ms,mean_elapsed_ms
+bplustree,3,10000,10000,12.261083,0.001226
